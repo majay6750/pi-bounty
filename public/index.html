@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pi Dev Bounty Board</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="https://sdk.minepi.com/pi-sdk.js"></script>
+  </head>
+  <body>
+    <main class="shell">
+      <p class="eyebrow">Pi Hackathon · Dev Micro-Gigs</p>
+      <h1>Pi Dev Bounty Board</h1>
+      <p class="lede">
+        Post developer micro-tasks funded in Test Pi, claim open bounties, submit deliverables, and approve payouts.
+      </p>
+
+      <section class="card" id="guest">
+        <h2>Pioneer sign-in</h2>
+        <p>Open this app in the Pi Sandbox to authenticate with Pi and post or claim developer tasks.</p>
+        <button id="login" type="button">Sign in with Pi</button>
+        <p class="status" id="status" role="status"></p>
+      </section>
+
+      <section class="card hidden" id="account">
+        <h2>Signed in</h2>
+        <p>Username <strong id="username"></strong></p>
+        <p class="uid">Verified uid <code id="uid"></code></p>
+        <p class="uid">Recorded Dev Earnings: <strong id="dev-earnings">0 Pi</strong></p>
+        <button id="pay" type="button">Pay 1 Test Pi (Demo)</button>
+        <p class="status" id="pay-status" role="status"></p>
+      </section>
+
+      <section class="card hidden" id="bounty-composer">
+        <h2>Post &amp; Fund a Dev Bounty</h2>
+        <label for="bounty-title">Task Title</label>
+        <input id="bounty-title" type="text" placeholder="e.g., Fix Pi SDK login button styling" />
+
+        <label for="bounty-desc">Requirements &amp; Deliverable</label>
+        <textarea id="bounty-desc" rows="3" placeholder="Describe what the developer needs to build or fix..."></textarea>
+
+        <label for="bounty-amount">Bounty Amount (Test Pi)</label>
+        <input id="bounty-amount" type="number" step="0.1" min="0.1" value="1" />
+
+        <button id="create-bounty" type="button">Fund with Pi &amp; Post Bounty</button>
+        <p class="status" id="bounty-status" role="status"></p>
+      </section>
+
+      <section class="card" id="bounty-board">
+        <h2>Open &amp; Active Bounties</h2>
+        <div id="tasks-list">Loading bounties...</div>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

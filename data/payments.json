@@ -1,0 +1,43 @@
+{
+  "payments": {
+    "BLSVDKQu7Dz6ftuvloraqk63ckv6": {
+      "paymentId": "BLSVDKQu7Dz6ftuvloraqk63ckv6",
+      "uid": "2b76a5db-09df-4ddf-baa3-6fd452b9bc25",
+      "product": "dev_bounty",
+      "amount": 2.0,
+      "fulfilled": true,
+      "txid": "52a05310d3ecd29df5125e7e3504759c808683c71b7e92371d78632a3f08d654"
+    },
+    "cA0D16Pju4V4b8WxBnBcd9lg9FFf": {
+      "paymentId": "cA0D16Pju4V4b8WxBnBcd9lg9FFf",
+      "uid": "2b76a5db-09df-4ddf-baa3-6fd452b9bc25",
+      "product": "dev_bounty",
+      "amount": 1.0,
+      "fulfilled": false
+    },
+    "5MKPuAqMZNoMAxuRXcGZCyCsuJZF": {
+      "paymentId": "5MKPuAqMZNoMAxuRXcGZCyCsuJZF",
+      "uid": "2b76a5db-09df-4ddf-baa3-6fd452b9bc25",
+      "product": "dev_bounty",
+      "amount": 5.0,
+      "fulfilled": true,
+      "txid": "156f1a6d0d91a07d15f95f3a09cb8f1ab59507b1c39a436d479f823ef3a2378c"
+    },
+    "BWjoLs28oMlf7yZMJ2mBi5ZFMkiv": {
+      "paymentId": "BWjoLs28oMlf7yZMJ2mBi5ZFMkiv",
+      "uid": "2b76a5db-09df-4ddf-baa3-6fd452b9bc25",
+      "product": "dev_bounty",
+      "amount": 8.0,
+      "fulfilled": true,
+      "txid": "9ff8268e813fbc0e8548cf794be2812162fdf9dacbc5884abd89ec1ad61e3805"
+    },
+    "60iar0qW9ksYF88RJDVwHb21ozPm": {
+      "paymentId": "60iar0qW9ksYF88RJDVwHb21ozPm",
+      "uid": "2b76a5db-09df-4ddf-baa3-6fd452b9bc25",
+      "product": "dev_bounty",
+      "amount": 8.0,
+      "fulfilled": true,
+      "txid": "fa9c5449ad96e3cef3a3f7cbc347a7e4761cf967197859ee58f11fece6158cc6"
+    }
+  }
+}

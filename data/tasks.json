@@ -1,0 +1,21 @@
+{
+  "tasks": [
+    {
+      "id": "bounty_65d6357b",
+      "title": "First task for Developers",
+      "description": "Lets Make PI World",
+      "amount_pi": 8.0,
+      "payment_id": "60iar0qW9ksYF88RJDVwHb21ozPm",
+      "status": "paid",
+      "client_uid": "2b76a5db-09df-4ddf-baa3-6fd452b9bc25",
+      "client_username": "Ajaymourya1994",
+      "dev_uid": "2b76a5db-09df-4ddf-baa3-6fd452b9bc25",
+      "dev_username": "Ajaymourya1994",
+      "submission_url": "[https://github.com/Ajaymourya1994/pi-dev-bounty-board/pull/1]",
+      "submission_notes": "Work Done",
+      "created_at": "2026-12-01T16:48:17.769427+00:00",
+      "updated_at": "2026-12-01T16:52:02.518883+00:00",
+      "paid_at": "2026-12-01T16:52:02.518883+00:00"
+    }
+  ]
+}
